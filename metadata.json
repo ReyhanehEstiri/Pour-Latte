@@ -1,0 +1,6 @@
+{
+  "name": "Crema & Pour",
+  "description": "Interactive physics-based latte art simulator and custom specialty coffee ordering studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
