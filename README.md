@@ -1,20 +1,54 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ☕ Pour-Latte
 
-# Run and deploy your AI Studio app
+Design your own latte, right in the browser.
 
-This contains everything you need to run your app locally.
+**Live demo:** https://reyhanehestiri.github.io/Pour-Latte/
 
-View your app in AI Studio: https://ai.studio/apps/340300d6-85df-4c2e-a69f-43075e018db2
+## About
 
-## Run Locally
-
-**Prerequisites:**  Node.js
+Pour-Latte is a small interactive web app where you can create and customize your own latte design. It is built as a single-page frontend application and runs entirely in the browser.
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) 18 or newer
+- npm (comes with Node.js)
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/ReyhanehEstiri/Pour-Latte.git
+cd Pour-Latte
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+```
+
+Then open the local address shown in the terminal (usually http://localhost:5173).
+
+### Build for production
+
+```bash
+npm run build
+npm run preview
+```
+
+The production files are generated in the `dist/` folder.
+
+## Project Structure
+
+```
+Pour-Latte/
+├── src/             # Application source code
+├── index.html       # App entry point
+├── vite.config.ts   # Vite configuration
+├── package.json     # Dependencies and scripts
+└── tsconfig.json    # TypeScript configuration
+```
+
